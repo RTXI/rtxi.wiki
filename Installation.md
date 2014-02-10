@@ -12,7 +12,7 @@ In general, if your system has ~4 Gb RAM or more, use the 64 Bit version.
 
 If you prefer to use Ubuntu, you can download the Ubuntu 12.04 (Precise Pangolin) Live CDs. Future RTXI development does not involve extending support to other Linux distributions, but determined users with ample time and adequate experience for troubleshooting are free to try them.  
 
-[Ubuntu 12.04 (32-bit)](http://releases.ubuntu.com/precise/ubuntu-12.04.4-desktop-i386.iso)
+[Ubuntu 12.04 (32-bit)](http://releases.ubuntu.com/precise/ubuntu-12.04.4-desktop-i386.iso)  
 [Ubuntu 12.04 (64-bit)](http://releases.ubuntu.com/precise/ubuntu-12.04.4-desktop-amd64.iso)  
 
 ####2. Log into the freshly installed distribution and clone the RTXI repository. This will download the installation scripts for setting up a real-time kernel and installing RTXI.
