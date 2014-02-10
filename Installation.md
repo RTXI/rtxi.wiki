@@ -33,7 +33,7 @@ Scripts are files ending with the extension ".sh".
 ````
 
 ####6. Download, compile, and install the real-time Xenomai-enabled kernel.
-This script may take up to an hour to complete depending on your system. By default, this script is setup to utilize the maximum number of
+This script may take up to an hour to complete depending on your system. By default, this script is setup to utilize the maximum number of cpus. 
 ````
   $ ./install_rt_kernel.sh
 ````
