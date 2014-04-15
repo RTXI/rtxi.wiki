@@ -6,16 +6,21 @@ Near-term development for this page is focused on adding tutorials for new RTXI 
 
 <table>
 <tr>
- <th width="180"><a href="http://www.rtxi.org">About RTXI<a href="http://www.rtxi.org"></th>
- <th width="180"> Documentation </th>
- <th width="180"><a href="https://github.com/RTXI/tutorials/wiki/Git-Tutorials">Git Usage</a></th>
- <th width="180"> Videos </th>
+ <th width="225"><a href="http://www.rtxi.org">About RTXI<a href="http://www.rtxi.org"></th>
+ <th width="225"><a href="https://github.com/RTXI/">Modules</a></th>
+ <th width="225"><a href="https://github.com/RTXI/tutorials/wiki/">Documentation</a></th>
+ <th width="225"><a href="https://www.youtube.com/channel/UCiMS2McJYwhmhq3L5X1piBg">Videos</th>
 </tr>
 <tr>
- <td w
-Base Code Tutorial idth="180"><p align=center><a href="http://www.rtxi.org"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/help.png"></img></a></p></td>
- <td width="180"><p align=center><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/documentation.png"></img></p></td>
- <td width="180"><p align=center><a href="https://github.com/RTXI/tutorials/wiki/Git-Tutorials"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/git.png"></img></a></p></td>
- <td width="180"><p align=center>TBD</p></td>
+ <td width="225"><p align=center><a href="http://www.rtxi.org"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/help.png"></img></a></p></td>
+ <td width="225"><p align=center><a href="https://github.com/RTXI"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/module.png"></img></a></p></td>
+ <td width="225"><p align=center><a href="https://github.com/RTXI/tutorials/wiki/Documentation"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/documentation.png"></img></a></p></td>
+ <td width="225"><p align=center>TBD</p></td>
+</tr>
+<tr>
+ <td><p align=top>Visit our site for information about the RTXI project and how it works.</p></td>
+ <td><p align=top>View all of the repositories for RTXI and the available modules.</p></td>
+ <td><p align=top>Read here for installation instructions, tutorials, and additional information.</p></td>
+ <td><p align=top>Currently empty. Look here in future for hardware installation videos.</p></td>
 </tr>
 </table>  
