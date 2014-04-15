@@ -14,8 +14,8 @@ Near-term development for this page is focused on adding tutorials for new RTXI 
 <tr>
  <td width="225"><p align=center><a href="http://www.rtxi.org"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/help.png"></img></a></p></td>
  <td width="225"><p align=center><a href="https://github.com/RTXI"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/module.png"></img></a></p></td>
- <td width="225"><p align=center><a href="https://github.com/RTXI/tutorials/wiki/Documentation"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/documentation.png"></img></a></p></td>
- <td width="225"><p align=center>TBD</p></td>
+ <td width="225"><p align=center><a href="https://github.com/RTXI/tutorials/wiki/"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/documentation.png"></img></a></p></td>
+ <td width="225"><p align=center><a href="https://www.youtube.com/channel/UCiMS2McJYwhmhq3L5X1piBg"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/video.png"></img></a></p></td>
 </tr>
 <tr>
  <td><p align=top>Visit our site for information about the RTXI project and how it works.</p></td>
