@@ -1,9 +1,4 @@
 Welcome to **RTXI** - the Real Time eXperiment Interface
-<!--
-Sign here if you want this repo at the top!
-Ansel George
--->
-
 
 <table>
 <tr>
