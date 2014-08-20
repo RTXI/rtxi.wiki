@@ -17,6 +17,6 @@ Welcome to **RTXI** - the Real Time eXperiment Interface
  <td><p align=top>Visit our site for information about the RTXI project and how it works.</p></td>
  <td><p align=top>View all of the repositories for RTXI and the available modules.</p></td>
  <td><p align=top>Read here for installation instructions, tutorials, and additional information.</p></td>
- <td><p align=top>Currently empty. Look here in future for hardware installation videos.</p></td>
+ <td><p align=top>Look here in future for hardware installation videos.</p></td>
 </tr>
 </table>  
