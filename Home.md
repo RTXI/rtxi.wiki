@@ -14,9 +14,9 @@ Welcome to **RTXI** - the Real Time eXperiment Interface
  <td width="229"><p align=center><a href="https://www.youtube.com/channel/UCiMS2McJYwhmhq3L5X1piBg"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/video.png"></img></a></p></td>
 </tr>
 <tr>
- <td><p align=top>Visit our site for information about the RTXI project and how it works.</p></td>
- <td><p align=top>View all of the repositories for RTXI and the available modules.</p></td>
- <td><p align=top>Read here for installation instructions, tutorials, and additional information.</p></td>
- <td><p align=top>Look here in future for hardware installation videos.</p></td>
+ <td><p align=top>Visit our site for detail about the RTXI project.</p></td>
+ <td><p align=top>View all the RTXI repositories and modules.</p></td>
+ <td><p align=top>Look here for installation instructions and tutorials.</p></td>
+ <td><p align=top>Check out our video tutorials.</p></td>
 </tr>
 </table>  
