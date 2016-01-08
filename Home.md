@@ -10,7 +10,7 @@ Welcome to **RTXI** - the Real Time eXperiment Interface
 <tr>
  <td width="229"><p align=center><a href="http://www.rtxi.org"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/help.png"></img></a></p></td>
  <td width="229"><p align=center><a href="https://github.com/RTXI"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/module.png"></img></a></p></td>
- <td width="229"><p align=center><a href="https://github.com/RTXI/tutorials/wiki/"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/documentation.png"></img></a></p></td>
+ <td width="229"><p align=center><a href="http/rtxi.org/docs"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/documentation.png"></img></a></p></td>
  <td width="229"><p align=center><a href="https://www.youtube.com/channel/UCiMS2McJYwhmhq3L5X1piBg"><img src="https://raw.githubusercontent.com/RTXI/tutorials/master/icons/video.png"></img></a></p></td>
 </tr>
 <tr>
